@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mystère Charme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+      font-family: 'Roboto', sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      background-color: #1e1e1e;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .container:hover {
+      transform: scale(1.02);
+    }
+
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+      color: #f9f9f9;
+    }
+
+    .description {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      color: #d1d1d1;
+      line-height: 1.6;
+    }
+
+    .socials a {
+      display: block;
+      margin: 10px auto;
+      text-decoration: none;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 10px;
+      width: fit-content;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    .snap:hover {
+      background: #fffc00;
+      color: #000;
+    }
+
+    .insta:hover {
+      background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+      color: #fff;
+    }
+
+    .tiktok:hover {
+      background: linear-gradient(45deg, #25f4ee, #fe2c55);
+      color: #fff;
+    }
+
+    .phone:hover {
+      background: #1db954;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .profile-pic {
+        width: 140px;
+        height: 140px;
+      }
+
+      h1 {
+        font-size: 1.7rem;
+      }
+
+      .description {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Remplace photo.jpg par le nom de ta photo -->
+    <img src="image0.jpeg" alt="Photo stylée" class="profile-pic" />
+
+    <h1>Mystérieux & Magnétique</h1>
+    <p class="description">
+      Charisme naturel, regard qui parle, et un sourire à tomber.  
+      Ici pour rencontrer quelqu’un de vrai... et peut-être plus.  
+      Swipe la vraie vie, ose envoyer un message 💌
+    </p>
+
+    <div class="socials">
+      <a href="https://snapchat.com/add/nz.k69" target="_blank" class="snap">👻 Snap : nz.k69</a>
+      <a href="https://instagram.com/_sc0tt9" target="_blank" class="insta">📸 Insta : _sc0tt9</a>
+      <a href="https://tiktok.com/@s1fn__69" target="_blank" class="tiktok">🎵 TikTok : s1fn__69</a>
+      <a href="tel:+33767714591" class="phone">📞 07 67 71 45 91</a>
+    </div>
+  </div>
+
+</body>
+</html>
